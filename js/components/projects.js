@@ -14,8 +14,8 @@ export function initProjects() {
           <p class="project-row-summary">${proj.summary}</p>
         </div>
         <span class="project-row-stack">${proj.stack}</span>
-        <span class="project-row-arrow" aria-hidden="true">
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        <span class="project-row-arrow" aria-label="${proj.label || 'Open link'}">
+          <i class="${proj.label === 'Play Store' ? 'fa-brands fa-google-play' : 'fa-solid fa-arrow-up-right-from-square'}" aria-hidden="true"></i>
         </span>
       </a>`
     )

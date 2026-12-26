@@ -71,7 +71,25 @@ export const skillGroups = [
 
 export const education = {
   school: 'University of Rajshahi',
-  degree: 'BSc in Computer Science and Engineering',
+  degree: 'BSc in Computer Science and Engineering · Graduated 2025',
   coursework:
     'Data Structures, Algorithms, Object-Oriented Design, Software Engineering, Design Patterns, Operating Systems, Database Management, Web Engineering',
 };
+
+export const achievements = [
+  {
+    icon: 'fa-solid fa-trophy',
+    title: '2nd Runner-Up · Learnathon 3.0',
+    desc: 'Selected into Top 169 from 1,000+ competing teams and awarded 2nd Runner-Up among Flutter teams (sponsored by Brain Station 23).',
+  },
+  {
+    icon: 'fa-brands fa-google-play',
+    title: '5 Live Products Shipped',
+    desc: '4 Android apps published on Google Play across health, lifestyle, and gaming — plus Onuvuti powered by Go on AWS.',
+  },
+  {
+    icon: 'fa-solid fa-code',
+    title: '500+ Algorithmic Problems',
+    desc: 'Consistent problem-solving track record across Codeforces, LeetCode, CodeChef, and Beecrowd in C++ and Dart.',
+  },
+];

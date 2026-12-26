@@ -1,4 +1,4 @@
-import { experience, skillGroups, education } from '../data/experience.js';
+import { experience, skillGroups, education, achievements } from '../data/experience.js';
 
 export function initExperienceAndSkills() {
   const timeline = document.getElementById('experience-timeline');
@@ -54,5 +54,21 @@ export function initExperienceAndSkills() {
       </div>
       <p class="edu-coursework"><strong>Coursework:</strong> ${education.coursework}</p>
     `;
+  }
+
+  const achGrid = document.getElementById('achievements-grid');
+  if (achGrid) {
+    achGrid.innerHTML = achievements
+      .map(
+        (ach) => `
+        <article class="achievement-card reveal">
+          <span class="achievement-icon" aria-hidden="true">
+            <i class="${ach.icon}"></i>
+          </span>
+          <h3 class="achievement-title">${ach.title}</h3>
+          <p class="achievement-desc">${ach.desc}</p>
+        </article>`
+      )
+      .join('');
   }
 }

@@ -4,6 +4,7 @@ import { initShowcase } from './components/showcase.js';
 import { initProjects } from './components/projects.js';
 import { initExperienceAndSkills } from './components/experience.js';
 import { initContact } from './components/contact.js';
+import { initCvPreview } from './components/cvModal.js';
 import { initReveal } from './utils/reveal.js';
 import { initMotion } from './utils/motion.js';
 import { initEffects } from './utils/effects.js';
@@ -29,6 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initProjects();
   initExperienceAndSkills();
   initContact();
+  initCvPreview();
   initReveal();
   initMotion();
   initEffects();
