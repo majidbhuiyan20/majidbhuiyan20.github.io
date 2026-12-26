@@ -12,7 +12,10 @@ export function initExperienceAndSkills() {
             <div class="timeline-location">${item.location}</div>
           </div>
           <div>
-            <h3 class="timeline-role">${item.role}</h3>
+            <div class="timeline-role-row">
+              <h3 class="timeline-role">${item.role}</h3>
+              ${item.award ? `<span class="timeline-award"><i class="fa-solid fa-trophy" aria-hidden="true"></i> ${item.award}</span>` : ''}
+            </div>
             <p class="timeline-company">${item.company}</p>
             <ul class="timeline-points">
               ${item.points.map((pt) => `<li>${pt}</li>`).join('')}

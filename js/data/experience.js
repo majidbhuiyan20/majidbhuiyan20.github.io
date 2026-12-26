@@ -8,7 +8,7 @@ export const experience = [
       'Architecting and shipping cross-platform mobile applications in Flutter and Dart with clean architecture.',
       'Building scalable backend services using Go (Golang) and PostgreSQL alongside REST API integrations.',
       'Contributing to native iOS application features with Swift and collaborating closely with product teams.',
-      'Managing state efficiently with Provider and GetX while following Agile and Git/GitHub workflows.',
+      'Managing state efficiently with Riverpod, Provider, and GetX while following Agile and Git/GitHub workflows.',
     ],
   },
   {
@@ -27,9 +27,10 @@ export const experience = [
     location: 'Remote · Dhaka, BD',
     role: 'Flutter Developer Trainee',
     company: 'Geeky Solutions (Learnathon 3.0)',
+    award: '2nd Runner-Up · Top 169 of 1,000+ Teams',
     points: [
-      'Shortlisted into Top 169 from 1,000+ teams and finished as 2nd Runner-Up in Geeky Solutions Learnathon 3.0.',
-      'Engineered VoiceBridge using MVVM architecture, GetX/Provider state management, and Flame games.',
+      'Selected into Top 169 shortlisted teams from 1,000+ applicants and won 2nd Runner-Up in Geeky Solutions Learnathon 3.0.',
+      'Engineered VoiceBridge using MVVM architecture, Provider and GetX state management, and Flame games.',
       'Implemented Firebase Authentication, API integrations, and Agile sprint delivery.',
     ],
   },
@@ -44,7 +45,7 @@ export const skillGroups = [
   {
     icon: 'fa-solid fa-layer-group',
     title: 'Architecture & State',
-    items: 'Clean Architecture, MVVM, Provider, GetX, Riverpod, Core Data, Design Patterns',
+    items: 'Clean Architecture, MVVM, Riverpod, Provider, GetX, Core Data, Design Patterns',
   },
   {
     icon: 'fa-solid fa-server',
