@@ -26,8 +26,8 @@
 .portrait-stage {
   position: relative;
   width: 100%;
-  max-width: 340px;
-  padding: 20px 18px;
+  max-width: 368px;
+  padding: 20px 36px 64px;
   display: flex;
   justify-content: center;
 }
@@ -41,8 +41,8 @@
 
 .float-app {
   position: absolute;
-  width: 48px;
-  height: 48px;
+  width: 46px;
+  height: 46px;
   padding: 3px;
   border-radius: 14px;
   background: var(--bg-card);
@@ -99,16 +99,21 @@
   transform: translateX(-50%) translateY(0);
 }
 
-/* Carefully balanced orbital positions around the portrait card */
-.float-app[data-slot="0"] { top: 8%;    left: -14px;  --dur: 5.4s; --delay: -0.4s; }
-.float-app[data-slot="1"] { top: 14%;   right: -14px; --dur: 6.2s; --delay: -1.6s; }
-.float-app[data-slot="2"] { top: 48%;   left: -24px;  --dur: 5.8s; --delay: -2.2s; }
-.float-app[data-slot="3"] { bottom: 20%; right: -20px; --dur: 6.6s; --delay: -0.9s; }
-.float-app[data-slot="4"] { bottom: 4%; left: 10%;    --dur: 5.2s; --delay: -2.8s; }
+/* Balanced outer-perimeter positions — zero overlap with portrait face or caption */
+.float-app[data-slot="0"] { top: 10px;   left: 2px;   --dur: 5.4s; --delay: -0.4s; }
+.float-app[data-slot="1"] { top: 24px;   right: 2px;  --dur: 6.2s; --delay: -1.6s; }
+.float-app[data-slot="2"] { top: 38%;    left: -6px;  --dur: 5.8s; --delay: -2.2s; }
+.float-app[data-slot="3"] { top: 43%;    right: -6px; --dur: 6.6s; --delay: -0.9s; }
+.float-app[data-slot="4"] { bottom: 2px; left: 50%;   margin-left: -23px; --dur: 5.2s; --delay: -2.8s; animation-name: floatIconBottom; }
 
 @keyframes floatIcon {
   0%   { transform: translate3d(0, 0, 0) rotate(-2deg); }
-  100% { transform: translate3d(0, -10px, 0) rotate(2deg); }
+  100% { transform: translate3d(0, -8px, 0) rotate(2deg); }
+}
+
+@keyframes floatIconBottom {
+  0%   { transform: translate3d(0, 0, 0) rotate(-1.5deg); }
+  100% { transform: translate3d(0, 5px, 0) rotate(1.5deg); }
 }
 
 /* ---------- 3. Sliding Spring Pill (Nav & Filters) ---------- */
@@ -284,6 +289,7 @@
 
   .float-app {
     position: static;
+    margin-left: 0 !important;
     width: 44px;
     height: 44px;
     animation: none;
