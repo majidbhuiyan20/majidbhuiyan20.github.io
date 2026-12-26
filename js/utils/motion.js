@@ -58,6 +58,8 @@ function initCounters() {
 
   const animateValue = (el) => {
     const raw = el.textContent.trim();
+    // Skip ordinals like "2nd Runner-Up" so they don't count "0nd -> 2nd"
+    if (/\d+(st|nd|rd|th)\b/i.test(raw)) return;
     const match = raw.match(/^([^0-9]*)(\d+)(.*)$/);
     if (!match) return;
 

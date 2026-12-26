@@ -3,7 +3,7 @@ export const engineeringProjects = [
     index: '01',
     title: 'Voice Bridge — Child Learning App',
     summary:
-      'Built for Geeky Solutions Learnathon 3.0 (Top 169 of 1000+ teams). Interactive Flame Engine cognitive games and early literacy modules for ages 3–8.',
+      '2nd Runner-Up at Geeky Solutions Learnathon 3.0 (shortlisted into Top 169 from 1,000+ teams). Interactive Flame Engine cognitive games and early literacy modules for ages 3–8.',
     stack: 'Flutter · Flame Engine · GetX · Provider',
     url: 'https://github.com/Learnathon-By-Geeky-Solutions/deltaforce',
   },

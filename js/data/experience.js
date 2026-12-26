@@ -28,7 +28,7 @@ export const experience = [
     role: 'Flutter Developer Trainee',
     company: 'Geeky Solutions (Learnathon 3.0)',
     points: [
-      'Selected among 169 teams from over 1,000+ applicants for Learnathon 3.0.',
+      'Shortlisted into Top 169 from 1,000+ teams and finished as 2nd Runner-Up in Geeky Solutions Learnathon 3.0.',
       'Engineered VoiceBridge using MVVM architecture, GetX/Provider state management, and Flame games.',
       'Implemented Firebase Authentication, API integrations, and Agile sprint delivery.',
     ],

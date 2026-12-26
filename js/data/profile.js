@@ -20,6 +20,6 @@ export const profile = {
     { value: '5', label: 'Live products shipped' },
     { value: '4', label: 'Google Play releases' },
     { value: '500+', label: 'DSA problems solved' },
-    { value: 'Top 169', label: 'Learnathon 3.0 (of 1000+)' },
+    { value: '2nd Runner-Up', label: 'Learnathon 3.0 · Top 169 of 1,000+ teams' },
   ],
 };
