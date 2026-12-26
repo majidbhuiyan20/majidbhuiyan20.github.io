@@ -1,7 +1,7 @@
 export const experience = [
   {
     period: 'Nov 2025 — Present',
-    location: 'Dhaka, BD',
+    location: 'Onsite · Dhaka, BD',
     role: 'Mobile App Developer',
     company: 'Softvence Delta',
     points: [
