@@ -1,8 +1,8 @@
 export const experience = [
   {
     period: 'Nov 2025 — Present',
-    location: 'Remote · Dhaka, BD',
-    role: 'Jr. Flutter Developer',
+    location: 'Dhaka, BD',
+    role: 'Mobile App Developer',
     company: 'Softvence Delta',
     points: [
       'Architecting and shipping cross-platform mobile applications in Flutter and Dart with clean architecture.',

@@ -4,22 +4,31 @@ export function initHeader() {
   const header = document.getElementById('site-header');
   const themeBtn = document.getElementById('theme-toggle');
   const themeIcon = document.getElementById('theme-icon');
+  const themeLabel = document.getElementById('theme-label');
   const menuBtn = document.getElementById('menu-toggle');
   const menuIcon = document.getElementById('menu-icon');
   const drawer = document.getElementById('mobile-drawer');
   const navLinks = document.querySelectorAll('[data-nav-link]');
   const sections = document.querySelectorAll('main section[id]');
 
-  const applyTheme = (theme) => {
+  const applyTheme = (theme, animate = false) => {
     document.documentElement.setAttribute('data-theme', theme);
     if (themeIcon) {
       themeIcon.className = theme === 'light' ? 'fa-regular fa-moon' : 'fa-regular fa-sun';
+    }
+    if (themeLabel) {
+      themeLabel.textContent = theme === 'light' ? 'Dark' : 'Light';
     }
     if (themeBtn) {
       themeBtn.setAttribute(
         'aria-label',
         theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'
       );
+      if (animate) {
+        themeBtn.classList.remove('is-switching');
+        void themeBtn.offsetWidth;
+        themeBtn.classList.add('is-switching');
+      }
     }
   };
 
@@ -30,7 +39,7 @@ export function initHeader() {
     const current = document.documentElement.getAttribute('data-theme');
     const next = current === 'light' ? 'dark' : 'light';
     localStorage.setItem(THEME_KEY, next);
-    applyTheme(next);
+    applyTheme(next, true);
   });
 
   const setDrawerOpen = (open) => {

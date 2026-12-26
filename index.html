@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Majid Bhuiyan — Mobile &amp; Product Engineer</title>
-  <meta name="description" content="Portfolio of Majid Bhuiyan, Jr. Flutter Developer & Product Engineer shipping cross-platform mobile apps, native iOS experiences, Go backends, and live web platforms." />
-  <meta property="og:title" content="Majid Bhuiyan — Mobile & Product Engineer" />
-  <meta property="og:description" content="Shipping reliable mobile and web products from concept to Google Play and production." />
+  <title>Majid Bhuiyan — Mobile App Developer</title>
+  <meta name="description" content="Portfolio of Majid Bhuiyan, Mobile App Developer building production Flutter apps, native iOS experiences, Go backends, and live web platforms from Dhaka, Bangladesh." />
+  <meta property="og:title" content="Majid Bhuiyan — Mobile App Developer" />
+  <meta property="og:description" content="Mobile App Developer shipping reliable Android, iOS, and web products from concept to store." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://majidbhuiyan20.github.io/" />
   <meta property="og:image" content="https://majidbhuiyan20.github.io/Majid.jpg" />
@@ -39,8 +39,15 @@
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
   <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/animations.css" />
 </head>
 <body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-1"></span>
+    <span class="ambient-orb orb-2"></span>
+    <span class="ambient-orb orb-3"></span>
+  </div>
   <a href="#work" class="sr-only">Skip to shipped products</a>
 
   <!-- Sticky Navigation Header -->
@@ -60,8 +67,9 @@
       </nav>
 
       <div class="header-actions">
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light theme">
+        <button id="theme-toggle" class="theme-switch" type="button" aria-label="Switch to light theme" title="Toggle light / dark mode">
           <i id="theme-icon" class="fa-regular fa-sun" aria-hidden="true"></i>
+          <span id="theme-label">Light</span>
         </button>
         <a href="assets/cv/Majid-Bhuiyan-CV.pdf" download="Majid-Bhuiyan-CV.pdf" class="btn btn-secondary btn-sm header-cta">
           <i class="fa-solid fa-download" aria-hidden="true"></i>
@@ -91,20 +99,20 @@
       <div class="container">
         <div class="hero-grid">
           <div>
-            <div class="availability">
+            <div class="availability hero-anim" style="--d: 0ms">
               <span class="status-dot" aria-hidden="true"></span>
               <span>Available for remote roles &amp; freelance builds</span>
             </div>
 
-            <h1 class="hero-title">
-              Shipping reliable <span class="accent-text">mobile &amp; web products</span> from concept to store.
+            <h1 class="hero-title hero-anim" style="--d: 90ms">
+              Shipping reliable <span class="accent-shimmer">mobile &amp; web products</span> from concept to store.
             </h1>
 
-            <p class="hero-summary">
-              I’m Majid Bhuiyan — a Jr. Flutter Developer crafting cross-platform apps, native iOS experiences, and Go backends. Currently building at Softvence Delta while shipping live products on Google Play and the web.
+            <p class="hero-summary hero-anim" style="--d: 180ms">
+              I’m Majid Bhuiyan — a Mobile App Developer crafting cross-platform Flutter apps, native iOS experiences, and Go backends. Based in Dhaka and shipping live products on Google Play and the web.
             </p>
 
-            <div class="hero-actions">
+            <div class="hero-actions hero-anim" style="--d: 260ms">
               <a href="#work" class="btn btn-primary">
                 <span>View Shipped Products</span>
                 <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
@@ -127,8 +135,8 @@
               </a>
             </div>
 
-            <div class="hero-meta">
-              <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Rajshahi, Bangladesh (BST)</span>
+            <div class="hero-meta hero-anim" style="--d: 340ms">
+              <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Dhaka, Bangladesh</span>
               <a href="mailto:majid.bhuiyan2021@gmail.com">
                 <i class="fa-regular fa-envelope" aria-hidden="true"></i>
                 majid.bhuiyan2021@gmail.com
@@ -136,8 +144,8 @@
             </div>
           </div>
 
-          <div class="hero-portrait-wrap">
-            <figure class="portrait-card">
+          <div class="hero-portrait-wrap hero-anim" style="--d: 200ms">
+            <figure class="portrait-card portrait-float">
               <div class="portrait-frame">
                 <picture>
                   <source srcset="assets/image/majid.webp" type="image/webp" />
@@ -147,9 +155,9 @@
               <figcaption class="portrait-caption">
                 <div>
                   <div class="portrait-name">Majid Bhuiyan</div>
-                  <div class="portrait-role">Jr. Flutter Developer</div>
+                  <div class="portrait-role">Mobile App Developer</div>
                 </div>
-                <span class="portrait-loc">BD · Remote</span>
+                <span class="portrait-loc">Dhaka, BD</span>
               </figcaption>
             </figure>
           </div>

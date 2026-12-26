@@ -1,0 +1,363 @@
+/* ==========================================================================
+   Animations & Craft Motion — GPU-composited, Calm, Accessible
+   ========================================================================== */
+
+/* ---------- Top Scroll Progress Bar ---------- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2.5px;
+  width: 100%;
+  transform-origin: left center;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, var(--accent-strong), var(--accent), #2dd4bf);
+  z-index: 250;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* ---------- Ambient Drifting Orbs (Dark & Light) ---------- */
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.42;
+  will-change: transform;
+}
+
+.orb-1 {
+  width: 480px;
+  height: 480px;
+  top: -160px;
+  left: -100px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.28), transparent 70%);
+  animation: orbFloatA 18s ease-in-out infinite alternate;
+}
+
+.orb-2 {
+  width: 520px;
+  height: 520px;
+  top: 18%;
+  right: -180px;
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.20), transparent 70%);
+  animation: orbFloatB 22s ease-in-out infinite alternate;
+}
+
+.orb-3 {
+  width: 440px;
+  height: 440px;
+  bottom: -140px;
+  left: 32%;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.14), transparent 70%);
+  animation: orbFloatC 26s ease-in-out infinite alternate;
+}
+
+[data-theme="light"] .ambient-orb {
+  opacity: 0.55;
+}
+
+[data-theme="light"] .orb-1 {
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.18), transparent 70%);
+}
+
+[data-theme="light"] .orb-2 {
+  background: radial-gradient(circle, rgba(20, 184, 166, 0.14), transparent 70%);
+}
+
+[data-theme="light"] .orb-3 {
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.13), transparent 70%);
+}
+
+@keyframes orbFloatA {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(90px, 60px, 0) scale(1.12); }
+}
+
+@keyframes orbFloatB {
+  0%   { transform: translate3d(0, 0, 0) scale(1.04); }
+  100% { transform: translate3d(-85px, 90px, 0) scale(0.92); }
+}
+
+@keyframes orbFloatC {
+  0%   { transform: translate3d(0, 0, 0) scale(0.96); }
+  100% { transform: translate3d(70px, -70px, 0) scale(1.1); }
+}
+
+/* ---------- Theme Switch Pill ---------- */
+.theme-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 36px;
+  padding: 0 0.85rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: background-color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out),
+              transform var(--dur-fast) var(--ease-out);
+}
+
+.theme-switch:hover {
+  border-color: var(--border-accent);
+  background: var(--bg-card-hover);
+  transform: translateY(-1px);
+}
+
+.theme-switch i {
+  color: var(--accent);
+  transition: transform 420ms var(--ease-spring);
+}
+
+.theme-switch.is-switching i {
+  transform: rotate(360deg) scale(1.15);
+}
+
+/* ---------- Hero Entrance Choreography ---------- */
+.hero-anim {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroRise 0.72s var(--ease-out) forwards;
+  animation-delay: var(--d, 0ms);
+}
+
+@keyframes heroRise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Subtle Accent Text Shimmer ---------- */
+.accent-shimmer {
+  background: linear-gradient(
+    110deg,
+    var(--accent-strong) 0%,
+    var(--accent) 32%,
+    #5eead4 50%,
+    var(--accent) 68%,
+    var(--accent-strong) 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerFlow 6.5s linear infinite;
+}
+
+[data-theme="light"] .accent-shimmer {
+  background: linear-gradient(
+    110deg,
+    #047857 0%,
+    #059669 32%,
+    #0d9488 50%,
+    #059669 68%,
+    #047857 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes shimmerFlow {
+  0%   { background-position: 0% center; }
+  100% { background-position: 220% center; }
+}
+
+/* ---------- Pulsing Live Availability Dot ---------- */
+.status-dot {
+  position: relative;
+}
+
+.status-dot::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent);
+  opacity: 0;
+  animation: statusPulse 2.4s ease-out infinite;
+}
+
+@keyframes statusPulse {
+  0%   { transform: scale(0.7); opacity: 0.75; }
+  80%  { transform: scale(1.9); opacity: 0; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+/* ---------- Gentle Portrait Float & Hover ---------- */
+.portrait-float {
+  animation: gentleFloat 6.5s ease-in-out infinite;
+  transition: transform var(--dur-base) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out),
+              border-color var(--dur-base) var(--ease-out);
+}
+
+.portrait-float:hover {
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-lg);
+}
+
+.portrait-frame img {
+  transition: transform 0.7s var(--ease-out);
+}
+
+.portrait-float:hover .portrait-frame img {
+  transform: scale(1.04);
+}
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50%      { transform: translateY(-8px); }
+}
+
+/* ---------- Interactive Card Spotlight Glow ---------- */
+.product-card,
+.timeline-item,
+.skill-card,
+.contact-card {
+  position: relative;
+}
+
+.product-card::after,
+.timeline-item::after,
+.skill-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 280ms var(--ease-out);
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(52, 211, 153, 0.11),
+    transparent 42%
+  );
+}
+
+[data-theme="light"] .product-card::after,
+[data-theme="light"] .timeline-item::after,
+[data-theme="light"] .skill-card::after {
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(5, 150, 105, 0.08),
+    transparent 42%
+  );
+}
+
+.product-card:hover::after,
+.timeline-item:hover::after,
+.skill-card:hover::after {
+  opacity: 1;
+}
+
+/* ---------- Filter Card Pop-In ---------- */
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.product-card.is-entering {
+  animation: cardEnter 0.46s var(--ease-out) both;
+}
+
+/* ---------- Button & Link Micro-Interactions ---------- */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 25%, rgba(255, 255, 255, 0.25) 50%, transparent 75%);
+  transform: translateX(-110%);
+  transition: transform 0.6s var(--ease-out);
+}
+
+.btn-primary:hover::before {
+  transform: translateX(110%);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.project-row {
+  transition: background-color var(--dur-fast) var(--ease-out),
+              padding-left var(--dur-base) var(--ease-out);
+}
+
+.project-row:hover {
+  padding-left: var(--space-5);
+}
+
+.contact-row {
+  transition: border-color var(--dur-fast) var(--ease-out),
+              transform var(--dur-fast) var(--ease-out);
+}
+
+.contact-row:hover {
+  transform: translateX(4px);
+}
+
+.brand-mark {
+  transition: transform var(--dur-base) var(--ease-spring);
+}
+
+.brand:hover .brand-mark {
+  transform: rotate(-8deg) scale(1.06);
+}
+
+/* ---------- Responsive Polish ---------- */
+@media (max-width: 640px) {
+  .theme-switch span {
+    display: none;
+  }
+  .theme-switch {
+    padding: 0;
+    width: 36px;
+    justify-content: center;
+  }
+}
+
+/* ---------- Reduced Motion Safety ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .ambient-orb,
+  .hero-anim,
+  .accent-shimmer,
+  .status-dot::after,
+  .portrait-float,
+  .product-card.is-entering {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .btn-primary::before,
+  .product-card::after,
+  .timeline-item::after,
+  .skill-card::after {
+    display: none;
+  }
+}

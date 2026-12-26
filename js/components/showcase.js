@@ -45,7 +45,7 @@ export function initShowcase() {
           : product.highlights.slice(0, 2);
 
         return `
-          <article class="product-card ${isFeatured ? 'is-featured' : ''} reveal is-visible" style="transition-delay: ${idx * 40}ms">
+          <article class="product-card is-entering ${isFeatured ? 'is-featured' : ''}" style="animation-delay: ${idx * 65}ms">
             <div class="product-visual ${product.surface}" data-open-product="${product.id}" role="button" tabindex="0" aria-label="Inspect ${product.name}">
               <div class="${frameClass}">
                 <img src="${product.strip}" alt="${product.name} preview" loading="lazy" />

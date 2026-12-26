@@ -1,15 +1,14 @@
 export const profile = {
   name: 'Majid Bhuiyan',
   monogram: 'MB',
-  role: 'Mobile & Product Engineer',
+  role: 'Mobile App Developer',
   availability: 'Available for remote roles & freelance builds',
   headlinePrefix: 'Shipping reliable',
   headlineAccent: 'mobile & web products',
   headlineSuffix: 'from concept to store.',
   summary:
-    'Jr. Flutter Developer building cross-platform apps, native iOS experiences, and scalable Go backends. Currently crafting production software at Softvence Delta while independently publishing apps on Google Play and the web.',
-  location: 'Rajshahi, Bangladesh',
-  timezone: 'BST (UTC+6)',
+    'Mobile App Developer crafting cross-platform Flutter apps, native iOS experiences, and scalable Go backends. Based in Dhaka, Bangladesh and independently publishing apps on Google Play and the web.',
+  location: 'Dhaka, Bangladesh',
   email: 'majid.bhuiyan2021@gmail.com',
   phone: '+880 1735683137',
   phoneHref: 'tel:+8801735683137',
