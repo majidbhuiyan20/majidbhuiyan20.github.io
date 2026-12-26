@@ -40,6 +40,7 @@
   <link rel="stylesheet" href="css/components.css" />
   <link rel="stylesheet" href="css/sections.css" />
   <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/effects.css" />
 </head>
 <body>
   <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
@@ -145,25 +146,32 @@
           </div>
 
           <div class="hero-portrait-wrap hero-anim" style="--d: 200ms">
-            <figure class="portrait-card portrait-float">
-              <div class="portrait-frame">
-                <picture>
-                  <source srcset="assets/image/majid.webp" type="image/webp" />
-                  <img src="Majid.jpg" alt="Portrait of Majid Bhuiyan" width="640" height="640" fetchpriority="high" />
-                </picture>
-              </div>
-              <figcaption class="portrait-caption">
-                <div>
-                  <div class="portrait-name">Majid Bhuiyan</div>
-                  <div class="portrait-role">Mobile App Developer</div>
+            <div class="portrait-stage">
+              <div id="floating-apps" class="floating-apps" aria-label="Featured live apps"></div>
+              <figure class="portrait-card portrait-float">
+                <div class="portrait-frame">
+                  <picture>
+                    <source srcset="assets/image/majid.webp" type="image/webp" />
+                    <img src="Majid.jpg" alt="Portrait of Majid Bhuiyan" width="640" height="640" fetchpriority="high" />
+                  </picture>
                 </div>
-                <span class="portrait-loc">Dhaka, BD</span>
-              </figcaption>
-            </figure>
+                <figcaption class="portrait-caption">
+                  <div>
+                    <div class="portrait-name">Majid Bhuiyan</div>
+                    <div class="portrait-role">Mobile App Developer</div>
+                  </div>
+                  <span class="portrait-loc">Dhaka, BD</span>
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
 
         <div id="stats-strip" class="stats-strip reveal" aria-label="Key milestones"></div>
+
+        <div class="marquee-band" aria-label="Technologies and platforms">
+          <div id="tech-marquee-track" class="marquee-track"></div>
+        </div>
       </div>
     </section>
 

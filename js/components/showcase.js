@@ -8,7 +8,7 @@ export function initShowcase() {
 
   let activeFilter = 'all';
 
-  const renderFilters = () => {
+  const initFilters = () => {
     filterContainer.innerHTML = productFilters
       .map(
         (f) => `
@@ -23,9 +23,15 @@ export function initShowcase() {
 
     filterContainer.querySelectorAll('[data-filter]').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (activeFilter === btn.dataset.filter) return;
         activeFilter = btn.dataset.filter;
-        renderFilters();
+        filterContainer.querySelectorAll('.filter-tab').forEach((tab) => {
+          const isActive = tab.dataset.filter === activeFilter;
+          tab.classList.toggle('is-active', isActive);
+          tab.setAttribute('aria-pressed', String(isActive));
+        });
         renderCards();
+        window.dispatchEvent(new CustomEvent('filter:activechange'));
       });
     });
   };
@@ -99,6 +105,6 @@ export function initShowcase() {
     });
   };
 
-  renderFilters();
+  initFilters();
   renderCards();
 }

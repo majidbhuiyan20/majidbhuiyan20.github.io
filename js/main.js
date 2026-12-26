@@ -6,6 +6,7 @@ import { initExperienceAndSkills } from './components/experience.js';
 import { initContact } from './components/contact.js';
 import { initReveal } from './utils/reveal.js';
 import { initMotion } from './utils/motion.js';
+import { initEffects } from './utils/effects.js';
 
 function renderStats() {
   const strip = document.getElementById('stats-strip');
@@ -30,4 +31,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initContact();
   initReveal();
   initMotion();
+  initEffects();
 });

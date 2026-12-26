@@ -35,11 +35,46 @@ export function initHeader() {
   const savedTheme = localStorage.getItem(THEME_KEY);
   applyTheme(savedTheme === 'light' ? 'light' : 'dark');
 
-  themeBtn?.addEventListener('click', () => {
+  themeBtn?.addEventListener('click', (e) => {
     const current = document.documentElement.getAttribute('data-theme');
     const next = current === 'light' ? 'dark' : 'light';
     localStorage.setItem(THEME_KEY, next);
-    applyTheme(next, true);
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!document.startViewTransition || prefersReduced) {
+      applyTheme(next, true);
+      return;
+    }
+
+    const rect = themeBtn.getBoundingClientRect();
+    const x = e.clientX || rect.left + rect.width / 2;
+    const y = e.clientY || rect.top + rect.height / 2;
+    const endRadius = Math.hypot(
+      Math.max(x, window.innerWidth - x),
+      Math.max(y, window.innerHeight - y)
+    );
+
+    const transition = document.startViewTransition(() => {
+      applyTheme(next, true);
+    });
+
+    transition.ready
+      .then(() => {
+        document.documentElement.animate(
+          {
+            clipPath: [
+              `circle(0px at ${x}px ${y}px)`,
+              `circle(${endRadius}px at ${x}px ${y}px)`,
+            ],
+          },
+          {
+            duration: 540,
+            easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            pseudoElement: '::view-transition-new(root)',
+          }
+        );
+      })
+      .catch(() => {});
   });
 
   const setDrawerOpen = (open) => {
@@ -79,10 +114,18 @@ export function initHeader() {
       }
     });
 
+    let changed = false;
     navLinks.forEach((link) => {
       const target = link.getAttribute('href')?.replace('#', '');
-      link.classList.toggle('is-active', target === activeId);
+      const shouldBeActive = target === activeId;
+      if (link.classList.contains('is-active') !== shouldBeActive) {
+        changed = true;
+      }
+      link.classList.toggle('is-active', shouldBeActive);
     });
+    if (changed) {
+      window.dispatchEvent(new CustomEvent('nav:activechange'));
+    }
   };
 
   window.addEventListener('scroll', updateScrollState, { passive: true });
