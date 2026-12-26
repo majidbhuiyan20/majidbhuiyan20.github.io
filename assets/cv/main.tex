@@ -1,0 +1,249 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[a4paper,margin=.5in]{geometry}
+\pagestyle{empty}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\renewcommand{\familydefault}{\sfdefault}
+
+\hypersetup{colorlinks=true, urlcolor=blue}
+
+% Original section style: bold title + full-width rule
+\newcommand{\sectionunderline}[1]{%
+  \vspace{6pt}%
+  \noindent\textbf{\large #1}\\[-8pt]%
+  \noindent\rule{\linewidth}{0.4pt}%
+  \vspace{2pt}%
+}
+
+\begin{document}
+
+%------------------------------------------------------------
+% HEADER
+%------------------------------------------------------------
+\begin{center}
+    {\LARGE \textbf{Majid Bhuiyan}} \\[2pt]
+    {\large  Mobile Application Developer (Flutter)} \\[3pt]
+    \textbf{Email:} \href{mailto:majid.bhuiyan2021@gmail.com}{\textcolor{blue}{majid.bhuiyan2021@gmail.com}} \;|\;
+    \textbf{Phone:} \textcolor{blue}{+8801735683137} \\[2pt]
+    \textbf{LinkedIn:} \href{https://linkedin.com/in/majid-bhuiyan}{\textcolor{blue}{majid-bhuiyan}} \;|\;
+    \textbf{GitHub:} \href{https://github.com/majidbhuiyan20}{\textcolor{blue}{majidbhuiyan20}}
+\end{center}
+
+%------------------------------------------------------------
+% PROFESSIONAL SUMMARY
+%------------------------------------------------------------
+\sectionunderline{Professional Summary}
+\noindent
+Flutter developer with 1.5+ years of hands-on experience building and shipping production-grade cross-platform mobile applications for Android and iOS. Proficient in Clean Architecture, MVVM, state management (Provider, Riverpod, GetX), and RESTful API integration. Delivered real apps on the Google Play Store, contributed to AI-powered features, and achieved 2nd Runner-Up at Geeky Solutions Learnathon 3.0 among 1000+ competing teams. Passionate about writing clean, scalable, and maintainable code.
+
+%------------------------------------------------------------
+% WORK EXPERIENCE
+%------------------------------------------------------------
+\sectionunderline{Work Experience}
+
+\noindent
+\textbf{Flutter Developer -- Softvence Delta} \\
+Nov 2025 -- Jun 2026 \;|\; Onsite \;|\; Dhaka, Bangladesh
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Built and maintained multiple production Flutter apps for Android and iOS, published and actively maintained on the \textbf{Google Play Store}.
+  \item Architected scalable codebases using \textbf{Clean Architecture} and \textbf{MVVM}, reducing long-term maintenance overhead.
+  \item Managed complex UI state across apps using \textbf{Provider} and \textbf{Riverpod}; improved widget rebuild efficiency.
+  \item Integrated secure \textbf{RESTful APIs} via \textbf{Dio} with token refresh, error handling, and local storage caching.
+  \item Implemented end-to-end authentication systems including token management and secure storage.
+  \item Collaborated with backend developers, UI/UX designers, and QA in \textbf{Agile} sprints.
+  \item Identified and resolved performance bottlenecks, improving app responsiveness across low-end and high-end devices.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\textbf{Flutter Developer (Intern) -- Softaar Technologies} \\
+Jul 2025 -- Oct 2025 \;|\; Remote \;|\; Dhaka, Bangladesh
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Developed cross-platform mobile apps using \textbf{Flutter} and \textbf{Dart}, contributing to an AI-powered product.
+  \item Implemented \textbf{Firebase Authentication} (email/password and anonymous) and \textbf{Cloud Firestore} for real-time sync.
+  \item Built AI integration features for generating garden and interior design concepts from user prompts using \textbf{LLM APIs}.
+  \item Managed async API calls, response parsing, and error recovery for AI-powered services.
+  \item Followed Clean Architecture principles; maintained consistent version control workflows via \textbf{Git/GitHub}.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\textbf{Flutter Developer Trainee -- Geeky Solutions} \\
+Nov 2024 -- May 2025 \;|\; Remote \;|\; Dhaka, Bangladesh
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item \textbf{Selected from 169 shortlisted teams out of 1000+} in Geeky Solutions Learnathon 3.0, sponsored by Brain Station 23.
+  \item Achieved \textbf{2nd Runner-Up} among all Flutter teams for outstanding project development and innovation.
+  \item Built \textbf{VoiceBridge}, a cross-platform child learning app using \textbf{MVVM} architecture and Agile methodologies.
+  \item Integrated the \textbf{Flame Engine} for interactive gamification features (shape matching, fruit slice games).
+  \item Managed state using \textbf{Provider} and \textbf{GetX}; implemented Firebase Authentication for secure access.
+\end{itemize}
+
+%------------------------------------------------------------
+% PROJECTS
+%------------------------------------------------------------
+\sectionunderline{Projects}
+
+\noindent
+\href{https://play.google.com/store/apps/details?id=com.matox.prescripto}{\textbf{\textcolor{blue}{Prescripto: Health Hub \& Rx -- Medical \& Health Tracker}}}
+\;|\; \textit{Flutter, Dart, SQLite, Offline-First, PDF} \hfill
+\href{https://play.google.com/store/apps/details?id=com.matox.prescripto}{\textbf{\textcolor{blue}{[Play Store]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Developed and published an \textbf{offline-first} prescription maker and personal health hub for physicians and patients on the \textbf{Google Play Store}, keeping all medical records strictly inside an isolated local \textbf{SQLite} database.
+  \item Built branded digital prescription creation with \textbf{PDF export} and \textbf{thermal printing} support alongside patient record management.
+  \item Implemented vitals tracking (blood pressure, glucose, BMI trends), maternal/women's health logs, cycle and OCP trackers, habit checklists, and 1-tap medication check-ins.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://onuvuti.site/}{\textbf{\textcolor{blue}{Onuvuti -- Social Storytelling \& Digital Gifting Platform}}}
+\;|\; \textit{Go (Golang), AWS, Full-Stack Web, PWA} \hfill
+\href{https://onuvuti.site/}{\textbf{\textcolor{blue}{[Live Site]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Built and deployed a live Bengali emotional expression and storytelling platform with a concurrent \textbf{Go (Golang)} backend hosted on \textbf{AWS}.
+  \item Engineered shareable anonymous confession/message links (NGL-style) with downloadable story-ready sticker cards, curated stories, and e-book reading flows.
+  \item Created interactive digital birthday and surprise letters featuring virtual cake cutting, wax seals, audio notes, countdown timers, and installable \textbf{PWA} support.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://play.google.com/store/apps/details?id=com.matox.noorerpoth}{\textbf{\textcolor{blue}{Noorer Poth -- Islamic Companion App}}}
+\;|\; \textit{Flutter, Riverpod, Firebase, Local Storage} \hfill
+\href{https://play.google.com/store/apps/details?id=com.matox.noorerpoth}{\textbf{\textcolor{blue}{[Play Store]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Developed and published an ad-free Islamic companion featuring \textbf{Zikir with statistics, progress tracking, graphical insights, and a 365-day streak system} alongside complete \textbf{Quran Tilawat} (all \textbf{114 Surahs} with audio, Bengali translation, and Tafseer).
+  \item Implemented accurate prayer times, \textbf{Salah \& Qaza trackers}, digital Tasbih, Masnoon Duas, authentic Hadiths, Prophets (Nobi) stories, and a Ramadan dashboard.
+  \item Built an in-app \textbf{Card Maker Studio} with 840+ quotes and watermark-free HD exports, powered by local data persistence and responsive Flutter UI.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://play.google.com/store/apps/details?id=com.matox.arrow_master}{\textbf{\textcolor{blue}{Arrow Master: Puzzle Quest -- Logic Puzzle Game}}}
+\;|\; \textit{Flutter, Procedural Logic, Animations} \hfill
+\href{https://play.google.com/store/apps/details?id=com.matox.arrow_master}{\textbf{\textcolor{blue}{[Play Store]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Developed and published a brain-training arrow labyrinth puzzle game featuring hundreds of handcrafted and procedural geometric boards (hearts, diamonds, butterflies, helixes).
+  \item Implemented progressive mechanics including locks, keys, pinwheel pivots, smart hints, and 3-life precision gameplay with smooth animations.
+  \item Added \textbf{50+ visual themes} (OLED Dark, Neon Cyber, Classic Zen, Sunset Glow) and collectible arrow skins for high player retention.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://play.google.com/store/apps/details?id=com.matox.fruit_slice}{\textbf{\textcolor{blue}{Fruit Slice Unlimited -- Arcade Game}}}
+\;|\; \textit{Flutter, Flame Engine, Firebase, Riverpod} \hfill
+\href{https://play.google.com/store/apps/details?id=com.matox.fruit_slice}{\textbf{\textcolor{blue}{[Play Store]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Developed and published a 100\% offline high-FPS (60/120fps) fruit-slicing arcade game built with the \textbf{Flame} engine and tuned low-latency swipe controls for multi-fruit combos.
+  \item Shipped three modes --- \textbf{Classic} (survival + Bomb Shield), \textbf{Arcade} (60s sprint with Freeze, Banana Frenzy, 2X Dragon Blade, Time Boost), and \textbf{Zen} --- with juice-splatter physics and sound effects.
+  \item Integrated \textbf{Firebase} for authentication and leaderboards; deployed to the \textbf{Google Play Store}.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://play.google.com/store/apps/details?id=com.ayniwellness.ayni_wellness&hl=en}{\textbf{\textcolor{blue}{Ayni Wellness}}}
+\;|\; \textit{Flutter, REST API, Firebase, Clean Architecture} \hfill
+\href{https://play.google.com/store/apps/details?id=com.ayniwellness.ayni_wellness&hl=en}{\textbf{\textcolor{blue}{[Play Store]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Contributed to a live wellness app on the Play Store delivering personalized spiritual and emotional guidance via AI.
+  \item Integrated secure REST APIs for dynamic assessments, content delivery, and personalized user features.
+  \item Built reusable, testable Flutter UI components; participated in debugging and performance optimization cycles.
+  \item Collaborated in an Agile team with backend developers, UI/UX designers, and PMs throughout the app lifecycle.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://github.com/majidbhuiyan20/RxDigi}{\textbf{\textcolor{blue}{RxDigi -- Offline Prescription Maker}}}
+\;|\; \textit{Flutter, SQLite, Offline Storage} \hfill
+\href{https://github.com/majidbhuiyan20/RxDigi}{\textbf{\textcolor{blue}{[GitHub]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Built a fully offline prescription management app that enables doctors to create, manage, and store digital prescriptions locally.
+  \item Integrated a searchable database of 25,000+ medicines, allowing doctors to quickly search, select, and add medicines while preparing prescriptions.
+  \item Implemented local storage for patient records and prescription history, enabling fast access and prescription management without an internet connection.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://github.com/Learnathon-By-Geeky-Solutions/deltaforce}{\textbf{\textcolor{blue}{VoiceBridge -- Child Learning App}}}
+\;|\; \textit{Flutter, Flame Engine, Firebase, Provider, GetX} \hfill
+\href{https://github.com/Learnathon-By-Geeky-Solutions/deltaforce}{\textbf{\textcolor{blue}{[GitHub]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Built a gamified learning app for children aged 3--8 to boost early literacy and cognitive development.
+  \item Designed interactive mini-games (Shape Matching, Fruit Slice) using the \textbf{Flame} engine; implemented phonics and early reading study modules.
+  \item Recognized at Learnathon 3.0 as a top-performing Flutter project among 1000+ competing teams.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://github.com/majidbhuiyan20/E-Commerce-Fluttter}{\textbf{\textcolor{blue}{Flutter E-Commerce App}}}
+\;|\; \textit{Flutter, Provider, REST API} \hfill
+\href{https://github.com/majidbhuiyan20/E-Commerce-Fluttter}{\textbf{\textcolor{blue}{[GitHub]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Developed a full-featured e-commerce app with product browsing, cart management, checkout flow, and REST API integration.
+  \item Implemented \textbf{Provider} for state management across cart, product listing, and UI layers with clean modular architecture.
+\end{itemize}
+
+\vspace{4pt}
+\noindent
+\href{https://github.com/majidbhuiyan20/EduNotify}{\textbf{\textcolor{blue}{EduNotify -- Class Schedule \& Notification App}}}
+\;|\; \textit{Flutter, Firebase, Firestore} \hfill
+\href{https://github.com/majidbhuiyan20/EduNotify}{\textbf{\textcolor{blue}{[GitHub]}}}
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item Built a real-time scheduling and push notification app with role-based access for teachers, class representatives, and students.
+  \item Used \textbf{Firebase Cloud Messaging} and \textbf{Firestore} for instant schedule updates and cross-platform notification delivery.
+\end{itemize}
+
+%------------------------------------------------------------
+% TECHNICAL SKILLS
+%------------------------------------------------------------
+\sectionunderline{Technical Skills}
+
+\begin{itemize}[leftmargin=*, itemsep=0pt, topsep=2pt]
+  \item \textbf{Mobile Development:} Flutter, Dart, iOS (Swift, SwiftUI), Firebase, Flame Game Engine, Responsive UI, Animations
+  \item \textbf{State Management:} Provider, GetX, Riverpod
+  \item \textbf{Architecture:} Clean Architecture, MVVM, OOP, Design Patterns, SOLID Principles
+  \item \textbf{APIs \& Backend:} RESTful API Integration, Dio, Firebase (Auth, Firestore, Cloud Functions), Go (Golang)
+  \item \textbf{Database:} Firestore, PostgreSQL, SQLite
+  \item \textbf{Tools \& Cloud:} AWS, Git, GitHub, Google Play Console, Postman, VS Code, Figma, Adobe Photoshop, Adobe Illustrator
+  \item \textbf{Languages:} Dart, Swift, Go, Java, C++, C
+  \item \textbf{Practices:} Agile / Scrum, SDLC, Code Review, Play Store Deployment, Testing \& Debugging
+  \item \textbf{Problem Solving:} 500+ problems solved on Codeforces, LeetCode, CodeChef, and Beecrowd
+\end{itemize}
+
+%------------------------------------------------------------
+% EDUCATION
+%------------------------------------------------------------
+\sectionunderline{Education}
+
+\noindent
+\textbf{University of Rajshahi} \hfill \textit{Graduated 2025} \\
+Bachelor of Science (B.Sc.) in Computer Science and Engineering \\[3pt]
+\textbf{Relevant Coursework:} Data Structures \& Algorithms, OOP (C++, Java), Software Engineering,
+Design Patterns, Operating Systems, Database Management Systems, Computer Networks,
+Mobile Application Development (Flutter, Swift/iOS), Web Engineering
+
+%------------------------------------------------------------
+% ACHIEVEMENTS
+%------------------------------------------------------------
+\sectionunderline{Achievements}
+
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item \textbf{2nd Runner-Up}, Geeky Solutions Learnathon 3.0 --- selected from 1000+ competing teams, sponsored by Brain Station 23.
+  \item Shipped and maintained a live production app (\textbf{Ayni Wellness}) available on the Google Play Store.
+  \item Solved \textbf{700+ competitive programming problems} across Codeforces, LeetCode, CodeChef, and Beecrowd.
+\end{itemize}
+
+%------------------------------------------------------------
+% ADDITIONAL SKILLS
+%------------------------------------------------------------
+\sectionunderline{Additional Skills}
+
+\begin{itemize}[leftmargin=*, itemsep=-1pt, topsep=2pt]
+  \item \textbf{Programming Languages:} C, C++, Java, Dart, Swift, Go
+  \item \textbf{Software Engineering:} OOP, Design Patterns, SDLC, Agile Methodology
+  \item \textbf{UI/UX \& Design Tools:} Figma, Adobe Photoshop, Adobe Illustrator
+  \item \textbf{Testing \& Debugging:} Postman, API Testing, Error Handling
+  \item \textbf{Soft Skills:} Critical Thinking, Team Collaboration, Leadership, Communication, Time Management, Adaptability
+\end{itemize}
+
+\end{document}

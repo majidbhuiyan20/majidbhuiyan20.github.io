@@ -1,0 +1,26 @@
+export const profile = {
+  name: 'Majid Bhuiyan',
+  monogram: 'MB',
+  role: 'Mobile & Product Engineer',
+  availability: 'Available for remote roles & freelance builds',
+  headlinePrefix: 'Shipping reliable',
+  headlineAccent: 'mobile & web products',
+  headlineSuffix: 'from concept to store.',
+  summary:
+    'Jr. Flutter Developer building cross-platform apps, native iOS experiences, and scalable Go backends. Currently crafting production software at Softvence Delta while independently publishing apps on Google Play and the web.',
+  location: 'Rajshahi, Bangladesh',
+  timezone: 'BST (UTC+6)',
+  email: 'majid.bhuiyan2021@gmail.com',
+  phone: '+880 1735683137',
+  phoneHref: 'tel:+8801735683137',
+  github: 'https://github.com/majidbhuiyan20',
+  linkedin: 'https://linkedin.com/in/majid-bhuiyan',
+  portraitWebp: 'assets/image/majid.webp',
+  portraitFallback: 'Majid.jpg',
+  stats: [
+    { value: '5', label: 'Live products shipped' },
+    { value: '4', label: 'Google Play releases' },
+    { value: '500+', label: 'DSA problems solved' },
+    { value: 'Top 169', label: 'Learnathon 3.0 (of 1000+)' },
+  ],
+};
